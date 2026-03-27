@@ -1,0 +1,13 @@
+node_modules/
+dist/
+out/
+release/
+dm-out/
+.distromate/
+.dart_tool/
+.idea/
+src-tauri/target/
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/

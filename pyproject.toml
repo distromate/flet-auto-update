@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "distromate-flet"
+version = "0.1.2"
+description = "Add auto update and packaging to Flet desktop apps with DistroMate"
+readme = "README.md"
+license = "MIT"
+keywords = ["flet", "distromate", "auto-update", "updater", "packaging", "desktop-app"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Build Tools",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "flet[cli]>=0.82",
+    "PyYAML>=6",
+    "tomli; python_version < '3.11'",
+]
+
+[project.urls]
+Homepage = "https://www.distromate.net/"
+Repository = "https://github.com/distromate/flet-auto-update"
+Issues = "https://github.com/distromate/flet-auto-update/issues"
+Documentation = "https://www.distromate.net/"
+
+[project.scripts]
+dm-plugin-flet = "flet_plus.stdio:main"
+
+[tool.setuptools]
+include-package-data = false
+packages = ["flet_plus"]

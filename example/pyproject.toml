@@ -1,0 +1,5 @@
+[project]
+name = "distromate-flet-sample"
+version = "0.1.0"
+description = "Minimal Flet desktop sample for DistroMate packaging"
+requires-python = ">=3.10"

@@ -1,0 +1,23 @@
+source:
+  type: adapter
+  plugin: flet
+  options:
+    projectDir: .
+    fletArgs:
+      - --name
+      - distromate-flet-sample
+      - --product-name
+      - DistroMate Flet Sample
+      - --file-description
+      - Flet desktop sample packaged by DistroMate
+      - --company-name
+      - Example Studio
+      - app.py
+appId: com.example.flet.sample
+productName: DistroMate Flet Sample
+package:
+  name: distromate-flet-sample
+  executable: dist/distromate-flet-sample.exe
+  publisher: Example Studio
+  language: english
+  packerVersion: 0.1.4
